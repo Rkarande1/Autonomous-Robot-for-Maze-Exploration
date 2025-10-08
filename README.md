@@ -32,17 +32,6 @@ Frontier-based exploration algorithm
 
 ROS-like navigation concepts (occupancy grids, frontier detection, path planning)
 
-**Project Structure**
-├── controllers/
-│   └── rosbot_controller/   # Python code for robot navigation
-├── worlds/
-│   ├── maze1.wbt
-│   ├── maze2.wbt
-│   ├── maze3.wbt
-│   ├── maze4.wbt
-│   └── maze5.wbt
-├── README.md
-└── requirements.txt         # Dependencies
 
 **Installation & Usage**
 
