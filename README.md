@@ -4,9 +4,9 @@
 This project implements a Webots simulation of a RosBot navigating through multiple mazes using a frontier-based exploration strategy.
 The goal of the robot is to autonomously explore the environment and sequentially reach two binary goals:
 
-The yellow pillar
+**Yellow pillar**
 
-The blue pillar
+**Blue pillar**
 
 The robot is tested across five different maze environments, each designed to evaluate its path planning, exploration efficiency, and obstacle avoidance capabilities.
 
